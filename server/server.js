@@ -26,13 +26,17 @@ app.use('/api', apiRoutes);
 // Live Stats Routes (real-time coding platform data)
 app.use('/api/live', liveStatsRoutes);
 
-app.listen(PORT, () => {
-    console.log(`Server running on http://localhost:${PORT}`);
-    // Initial sync on startup — saves all solved questions to CSV
-    syncAll().then(result => {
-        console.log('📊 Initial CSV sync complete:');
-        if (result.leetcode?.synced) console.log(`   ⚡ LeetCode: ${result.leetcode.total} questions saved`);
-        if (result.hackerrank?.synced) console.log(`   🟢 HackerRank: ${result.hackerrank.total} domains saved`);
-        if (result.gfg?.synced) console.log(`   🌿 GFG: synced`);
-    }).catch(err => console.error('Sync error:', err.message));
-});
+export default app;
+
+if (process.env.NODE_ENV !== 'production' && !process.env.VERCEL) {
+    app.listen(PORT, () => {
+        console.log(`Server running on http://localhost:${PORT}`);
+        // Initial sync on startup — saves all solved questions to CSV
+        syncAll().then(result => {
+            console.log('📊 Initial CSV sync complete:');
+            if (result.leetcode?.synced) console.log(`   ⚡ LeetCode: ${result.leetcode.total} questions saved`);
+            if (result.hackerrank?.synced) console.log(`   🟢 HackerRank: ${result.hackerrank.total} domains saved`);
+            if (result.gfg?.synced) console.log(`   🌿 GFG: synced`);
+        }).catch(err => console.error('Sync error:', err.message));
+    });
+}

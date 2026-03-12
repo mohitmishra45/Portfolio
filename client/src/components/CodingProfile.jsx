@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = '/api';
 
 const AnimatedCounter = ({ target }) => {
     const [count, setCount] = useState(0);

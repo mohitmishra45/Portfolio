@@ -13,7 +13,7 @@ const Achievements = lazy(() => import('./components/Achievements'));
 const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = '/api';
 
 // Loading Component for Suspense
 const SectionLoader = () => (
