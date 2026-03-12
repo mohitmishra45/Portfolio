@@ -1,0 +1,247 @@
+{
+    "hero": {
+        "name": "Mohit Kumar Mishra",
+        "roles": [
+            "Data Science",
+            "Machine Learning",
+            "Software Development"
+        ],
+        "tagline": "\"Aspiring Data Science Engineer pulling insights from complex data.\""
+    },
+    "about": {
+        "education": "B.Tech in Computer Science and Engineering at Lovely Professional University.",
+        "description": "Currently pursuing a B.Tech in Computer Science and Engineering at Lovely Professional University, with a strong focus on Data Science. Hands-on experience with C, C++, Python, DSA, Data Analysis, Machine Learning, and statistical modeling. Practical experience with JavaScript and Node.js.",
+        "stats": {
+            "problemsSolved": "244",
+            "dayStreak": "29",
+            "activeDays": "82",
+            "submissions": "319"
+        }
+    },
+    "coding": {
+        "leetcode": {
+            "solved": 152,
+            "easy": 94,
+            "med": 52,
+            "hard": 6
+        },
+        "hackerrank": {
+            "solved": 78,
+            "skills": [
+                "SQL",
+                "C++",
+                "Python"
+            ]
+        },
+        "gfg": {
+            "solved": 14,
+            "skills": [
+                "Fundamentals & DSA"
+            ]
+        }
+    },
+    "skills": [
+        {
+            "category": "Programming Languages",
+            "items": [
+                "Python",
+                "C",
+                "C++",
+                "Java",
+                "JavaScript",
+                "SQL",
+                "HTML5",
+                "CSS"
+            ],
+            "icon": "fa-code",
+            "color": "indigo"
+        },
+        {
+            "category": "Data Science & ML",
+            "items": [
+                "Scikit-Learn",
+                "NumPy",
+                "Pandas",
+                "Exploratory Data Analysis (EDA)",
+                "Generative AI",
+                "Machine Learning"
+            ],
+            "icon": "fa-brain",
+            "color": "purple"
+        },
+        {
+            "category": "Frameworks & Libraries",
+            "items": [
+                "React.js",
+                "Node.js",
+                "Flask",
+                "Tkinter",
+                "Streamlit"
+            ],
+            "icon": "fa-layer-group",
+            "color": "pink"
+        }
+    ],
+    "experience": [
+        {
+            "title": "B.Tech Computer Science and Engineering",
+            "company": "Lovely Professional University",
+            "date": "Aug 2023 - Jul 2027",
+            "description": "Bachelor of Technology degree with a focus on core CS and Data Science.",
+            "tech": [
+                "Data Science",
+                "DSA",
+                "Programming"
+            ],
+            "projects": []
+        },
+        {
+            "title": "Data Analyst Internship",
+            "company": "Acedemor",
+            "date": "Jun 2024 - Jul 2024",
+            "description": "Remote internship focusing on Exploratory Data Analysis, SQL, and data visualization.",
+            "tech": [
+                "Exploratory Data Analysis",
+                "SQL",
+                "Python",
+                "Data Analytics"
+            ],
+            "projects": []
+        },
+        {
+            "title": "Class 12th (Science)",
+            "company": "JEEWAN PUBLIC SCHOOL",
+            "date": "Aug 2020 - Oct 2022",
+            "description": "Completed higher secondary education focusing on Science.\nPercentage: 83.2%",
+            "tech": [],
+            "projects": []
+        },
+        {
+            "title": "Class 10th",
+            "company": "JEEWAN PUBLIC SCHOOL",
+            "date": "Aug 2019 - Jul 2020",
+            "description": "Completed primary education.\nPercentage: 81%",
+            "tech": [],
+            "projects": []
+        }
+    ],
+    "projects": [
+        {
+            "title": "MedPredict AI",
+            "date": "Oct 2025 - Dec 2025",
+            "description": "Intelligent multi-disease prediction platform using ML to analyze patient data for 6 major diseases.",
+            "tech": [
+                "Scikit-Learn",
+                "React.js",
+                "Machine Learning"
+            ],
+            "icon": "fa-heartbeat",
+            "color": "indigo"
+        },
+        {
+            "title": "Product Purchase Likelihood Prediction",
+            "date": "Jul 2025 - Aug 2025",
+            "description": "Interactive Streamlit dashboard using Logistic Regression and Decision Trees to predict customer behavior.",
+            "tech": [
+                "Python",
+                "Pandas",
+                "Scikit-Learn",
+                "Streamlit"
+            ],
+            "icon": "fa-chart-line",
+            "color": "green"
+        },
+        {
+            "title": "Myntra Sales Analytics Dashboard",
+            "date": "Feb 2025 - Apr 2025",
+            "description": "Python-based sales analysis with an AI assistant for natural language queries.",
+            "tech": [
+                "Pandas",
+                "Seaborn",
+                "Streamlit"
+            ],
+            "icon": "fa-shopping-bag",
+            "color": "purple"
+        },
+        {
+            "title": "Real-Time Process Monitoring Dashboard",
+            "date": "Feb 2025 - Apr 2025",
+            "description": "System metrics tracker with AI-powered anomaly detection and predictive analytics.",
+            "tech": [
+                "Tkinter",
+                "psutil",
+                "scikit-learn"
+            ],
+            "icon": "fa-microchip",
+            "color": "cyan"
+        },
+        {
+            "title": "Pizza Sales Dashboard",
+            "date": "Apr 2025 - May 2025",
+            "description": "KPI analysis of store performance and customer preferences using Excel and Pivot Tables.",
+            "tech": [
+                "Excel",
+                "Pivot Tables",
+                "Data Analysis"
+            ],
+            "icon": "fa-pizza-slice",
+            "color": "orange"
+        }
+    ],
+    "achievements": [
+        {
+            "title": "Prime Minister Scholarship",
+            "description": "Appreciation recipient for academic excellence.",
+            "icon": "fa-award",
+            "tech": []
+        },
+        {
+            "title": "244+ Problems Solved",
+            "description": "Across LeetCode, HackerRank & GeeksforGeeks",
+            "tech": [
+                "LeetCode",
+                "HackerRank",
+                "GFG"
+            ],
+            "icon": "fa-laptop-code"
+        }
+    ],
+    "certifications": [
+        {
+            "provider": "PW Skills",
+            "title": "Generative AI",
+            "image": "",
+            "link": "#"
+        },
+        {
+            "provider": "Oracle",
+            "title": "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
+            "image": "",
+            "link": "#"
+        },
+        {
+            "provider": "Academor",
+            "title": "Data Science",
+            "image": "",
+            "link": "#"
+        },
+        {
+            "provider": "Coursera",
+            "title": "Software Implementation and Testing",
+            "image": "",
+            "link": "#"
+        },
+        {
+            "provider": "HackerRank",
+            "title": "SQL (Basic)",
+            "image": "",
+            "link": "#"
+        },
+        {
+            "provider": "HackerRank",
+            "title": "SQL (Advanced)",
+            "image": "/assets/images/image.png",
+            "link": "https://www.hackerrank.com/certificates/e5ab1e996a04"
+        }
+    ]
+}
