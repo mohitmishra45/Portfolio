@@ -123,10 +123,11 @@ const Contact = () => {
 
                             {/* Download Resume Button */}
                             <a
-                                href="#"
+                                href="/assets/CV.pdf"
+                                download="Mohit_Kumar_Mishra_CV.pdf"
                                 className="w-full py-4 bg-[#1e3a8a] hover:bg-emerald-500 hover:text-black hover:shadow-accent text-white rounded-lg flex items-center justify-center gap-2 font-bold transition-all duration-300"
                             >
-                                Download Resume
+                                <i className="fas fa-download"></i> Download Resume
                             </a>
                         </div>
                     </motion.div>

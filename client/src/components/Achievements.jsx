@@ -89,6 +89,7 @@ const Achievements = ({ achievementsData, certsData }) => {
                                                         src={cert.image}
                                                         alt={cert.title}
                                                         className="w-full h-full object-cover opacity-80 group-hover/card:opacity-100 group-hover/card:scale-105 transition-all duration-500"
+                                                        loading="lazy"
                                                     />
                                                 ) : (
                                                     <div className="w-20 h-20 rounded-2xl bg-[#1a1a24] border border-white/10 flex items-center justify-center mb-4 shadow-xl group-hover/card:shadow-emerald-500/20 group-hover/card:border-emerald-500/30 transition-all duration-500">

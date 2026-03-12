@@ -59,7 +59,7 @@ const DownloadCSVButton = ({ platform, label }) => (
     <a
         href={`${API_BASE}/live/${platform}/csv`}
         download
-        className="inline-flex items-center gap-2 px-4 py-2 mt-4 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-medium hover:bg-indigo-500/20 hover:border-indigo-500/40 transition-all duration-300"
+        className="inline-flex items-center gap-2 px-4 py-2 mt-4 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-medium hover:bg-emerald-500/20 hover:border-emerald-500/40 transition-all duration-300"
     >
         <i className="fas fa-download"></i>
         {label || 'Download Solved (CSV)'}
@@ -89,7 +89,7 @@ const CodingProfile = ({ data, liveStats }) => {
                     transition={{ duration: 0.9 }}
                     className="text-center mb-16"
                 >
-                    <h2 className="text-4xl font-bold text-white section-heading">Coding <span className="text-indigo-400">Profile</span></h2>
+                    <h2 className="text-4xl font-bold text-white section-heading">Coding <span className="text-emerald-400">Profile</span></h2>
                     <p className="text-gray-400 mt-6 max-w-xl mx-auto">My competitive programming journey across platforms — visualized.</p>
                     {anyLive && (
                         <div className="mt-3">

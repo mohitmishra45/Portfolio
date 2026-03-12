@@ -1,10 +1,11 @@
 {
     "hero": {
         "name": "Mohit Kumar Mishra",
+        "profileImage": "/assets/images/profile.png",
         "roles": [
             "Data Science",
             "Machine Learning",
-            "Software Development"
+            "Software Developer"
         ],
         "tagline": "\"Aspiring Data Science Engineer pulling insights from complex data.\""
     },
@@ -54,7 +55,7 @@
                 "CSS"
             ],
             "icon": "fa-code",
-            "color": "indigo"
+            "color": "emerald"
         },
         {
             "category": "Data Science & ML",
@@ -87,7 +88,7 @@
             "title": "B.Tech Computer Science and Engineering",
             "company": "Lovely Professional University",
             "date": "Aug 2023 - Jul 2027",
-            "description": "Bachelor of Technology degree with a focus on core CS and Data Science.",
+            "description": "Bachelor of Technology degree with a focus on core CS and Data Science.\nCGPA: 8.39",
             "tech": [
                 "Data Science",
                 "DSA",
@@ -106,13 +107,16 @@
                 "Python",
                 "Data Analytics"
             ],
-            "projects": []
+            "projects": [
+                "Quiz Game",
+                "Loan Management System"
+            ]
         },
         {
             "title": "Class 12th (Science)",
             "company": "JEEWAN PUBLIC SCHOOL",
             "date": "Aug 2020 - Oct 2022",
-            "description": "Completed higher secondary education focusing on Science.\nPercentage: 83.2%",
+            "description": "Completed higher secondary education focusing on Science.\nPercentage: 83.4%",
             "tech": [],
             "projects": []
         },
@@ -135,8 +139,10 @@
                 "React.js",
                 "Machine Learning"
             ],
-            "icon": "fa-heartbeat",
-            "color": "indigo"
+            "image": "/assets/images/med1.png",
+            "github": "https://github.com/mohitmishra45/MedPredict-AI",
+            "live": "https://mohitmed.vercel.app/#home",
+            "color": "emerald"
         },
         {
             "title": "Product Purchase Likelihood Prediction",
@@ -148,7 +154,9 @@
                 "Scikit-Learn",
                 "Streamlit"
             ],
-            "icon": "fa-chart-line",
+            "image": "/assets/images/image copy 6.png",
+            "github": "https://github.com/mohitmishra45",
+            "live": "https://appuct-purchase-likelihood-prediction-dashboard-yxtnwwmntip7un.streamlit.app/",
             "color": "green"
         },
         {
@@ -157,22 +165,26 @@
             "description": "Python-based sales analysis with an AI assistant for natural language queries.",
             "tech": [
                 "Pandas",
-                "Seaborn",
+                "Python",
+                "Matplotlib",
                 "Streamlit"
             ],
-            "icon": "fa-shopping-bag",
-            "color": "purple"
+            "image": "/assets/images/myntra1.png",
+            "github": "https://github.com/mohitmishra45",
+            "live": "https://myntra-analytics.streamlit.app/",
+            "color": "cyan"
         },
         {
             "title": "Real-Time Process Monitoring Dashboard",
             "date": "Feb 2025 - Apr 2025",
             "description": "System metrics tracker with AI-powered anomaly detection and predictive analytics.",
             "tech": [
+                "Python",
                 "Tkinter",
                 "psutil",
                 "scikit-learn"
             ],
-            "icon": "fa-microchip",
+            "image": "/assets/images/image copy 3.png",
             "color": "cyan"
         },
         {
@@ -184,7 +196,7 @@
                 "Pivot Tables",
                 "Data Analysis"
             ],
-            "icon": "fa-pizza-slice",
+            "image": "/assets/images/image copy 4.png",
             "color": "orange"
         }
     ],
@@ -192,7 +204,7 @@
         {
             "title": "Prime Minister Scholarship",
             "description": "Appreciation recipient for academic excellence.",
-            "icon": "fa-award",
+            "icon": "fa-laptop-code",
             "tech": []
         },
         {
@@ -208,40 +220,46 @@
     ],
     "certifications": [
         {
-            "provider": "PW Skills",
-            "title": "Generative AI",
-            "image": "",
-            "link": "#"
-        },
-        {
             "provider": "Oracle",
             "title": "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
-            "image": "",
-            "link": "#"
+            "image": "/assets/images/oracleAi.png",
+            "date": "Sep 2025",
+            "link": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=0A9C7F66ABF00A3D38C066F14EDC8FCEA651B6447C72BB9DA51BE5173919E9CE"
+        },
+        {
+            "provider": "Cipher School",
+            "title": "A Guide To Machine Learning With Data Science",
+            "image": "/assets/images/image.png",
+            "date": "Jul 2025",
+            "link": "https://www.cipherschools.com/certificate?id=6628b66c2d7789dcb522a92b"
         },
         {
             "provider": "Academor",
             "title": "Data Science",
-            "image": "",
-            "link": "#"
-        },
-        {
-            "provider": "Coursera",
-            "title": "Software Implementation and Testing",
-            "image": "",
-            "link": "#"
+            "date": "Aug 2024",
+            "image": "/assets/images/image copy 2.png",
+            "link": "https://mail.google.com/mail/u/0/#inbox/FMfcgzQVzFVcHKsRvBXcKSWqFghTbNWV"
         },
         {
             "provider": "HackerRank",
             "title": "SQL (Basic)",
-            "image": "",
-            "link": "#"
+            "image": "/assets/images/SQL_BASIC.png",
+            "date": "May 2024",
+            "link": "https://www.hackerrank.com/certificates/02ef63d122e8"
         },
         {
             "provider": "HackerRank",
             "title": "SQL (Advanced)",
-            "image": "/assets/images/image.png",
+            "image": "/assets/images/SQL_ADVANCED.png",
+            "date": "May 2024",
             "link": "https://www.hackerrank.com/certificates/e5ab1e996a04"
+        },
+        {
+            "provider": "NPTEL",
+            "title": "Cloud Computing",
+            "image": "/assets/images/image copy.png",
+            "date": "May 2025",
+            "link": "#"
         }
     ]
 }

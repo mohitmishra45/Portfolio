@@ -73,51 +73,68 @@ const Projects = ({ data }) => {
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true }}
                                         transition={{ delay: idx * 0.1, duration: 0.5 }}
-                                        className="group/card relative h-[450px] rounded-2xl overflow-hidden bg-[#11111a] border border-white/10 hover-border-accent transition-all duration-500"
+                                        className="group/card relative min-h-[500px] flex flex-col rounded-2xl overflow-hidden bg-[#11111a] border border-white/10 hover-border-accent transition-all duration-500"
                                     >
                                         {/* Decorative Glow */}
                                         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-32 bg-emerald-500/10 rounded-full blur-3xl opacity-0 group-hover/card:opacity-100 transition-opacity duration-700"></div>
 
-                                        {/* Upper Half: Visual (Massive Icon & Title) */}
-                                        <div className="h-1/2 w-full flex flex-col items-center justify-center p-6 relative z-10 bg-gradient-to-b from-black/20 to-transparent border-b border-white/5 group-hover/card:-translate-y-4 transition-transform duration-500">
-                                            <div className="w-20 h-20 rounded-2xl bg-[#1a1a24] border border-white/10 flex items-center justify-center mb-4 shadow-xl group-hover/card:shadow-emerald-500/20 group-hover/card:border-emerald-500/30 transition-all duration-500">
-                                                <i className={`fas ${project.icon || 'fa-code'} text-4xl text-emerald-400`}></i>
-                                            </div>
-                                            <h3 className="text-xl md:text-2xl font-bold text-white text-center leading-tight">
-                                                {project.title}
-                                            </h3>
+                                        {/* Upper Half: Visual (Massive Icon or Image) */}
+                                        <div className="h-[220px] w-full relative z-10 overflow-hidden">
+                                            {project.image ? (
+                                                <img 
+                                                    src={project.image} 
+                                                    alt={project.title} 
+                                                    className="w-full h-full object-cover transition-transform duration-700 group-hover/card:scale-110"
+                                                />
+                                            ) : (
+                                                <div className="w-full h-full bg-[#1a1a24] flex items-center justify-center">
+                                                    <i className={`fas ${project.icon || 'fa-code'} text-5xl text-emerald-400 opacity-20 group-hover/card:opacity-50 transition-opacity duration-500`}></i>
+                                                </div>
+                                            )}
+                                            {/* Gradient Overlay for image */}
+                                            <div className="absolute inset-0 bg-gradient-to-t from-[#11111a] via-transparent to-transparent opacity-60"></div>
                                         </div>
 
-                                        {/* Lower Half: Details & Tech Stack */}
-                                        <div className="h-1/2 p-6 flex flex-col justify-between relative z-10 bg-[#0d0d16] group-hover/card:-translate-y-4 transition-transform duration-500">
-                                            <p className="text-gray-400 text-sm leading-relaxed line-clamp-3">
-                                                {project.description}
-                                            </p>
+                                        {/* Lower Half: Title, Details & Tech Stack */}
+                                        <div className="flex-1 p-6 flex flex-col relative z-10 bg-[#11111a] group-hover/card:bg-[#161622] transition-colors duration-500">
+                                            <div className="mb-4">
+                                                <h3 className="text-xl md:text-2xl font-bold text-white leading-tight mb-2 group-hover/card:text-emerald-400 transition-colors">
+                                                    {project.title}
+                                                </h3>
+                                                <p className="text-gray-400 text-sm leading-relaxed line-clamp-2">
+                                                    {project.description}
+                                                </p>
+                                            </div>
 
-                                            <div className="mt-4">
-                                                <div className="flex flex-wrap gap-2 mb-4">
+                                            <div className="mt-auto">
+                                                <div className="flex flex-wrap gap-2 mb-6">
                                                     {project.tech.slice(0, 3).map(t => (
-                                                        <span key={t} className="px-2.5 py-1 bg-emerald-500/10 text-emerald-400 text-xs font-semibold tracking-wider rounded border border-emerald-500/20">
+                                                        <span key={t} className="px-2.5 py-1 bg-emerald-500/10 text-emerald-400 text-[10px] uppercase font-bold tracking-wider rounded border border-emerald-500/20">
                                                             {t}
                                                         </span>
                                                     ))}
-                                                    {project.tech.length > 3 && (
-                                                        <span className="px-2 py-1 bg-gray-800 text-gray-400 text-xs rounded">
-                                                            +{project.tech.length - 3}
-                                                        </span>
-                                                    )}
+                                                </div>
+
+                                                {/* Action Buttons */}
+                                                <div className="flex gap-3 mt-4">
+                                                    <a 
+                                                        href={project.live || "#"} 
+                                                        target="_blank" 
+                                                        rel="noreferrer"
+                                                        className="flex-1 py-2 bg-emerald-500 hover:bg-emerald-400 text-black text-center rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2"
+                                                    >
+                                                        <i className="fas fa-external-link-alt text-xs"></i> Live Demo
+                                                    </a>
+                                                    <a 
+                                                        href={project.github || "#"} 
+                                                        target="_blank" 
+                                                        rel="noreferrer"
+                                                        className="flex-1 py-2 bg-transparent border border-white/10 hover:border-emerald-500/50 hover:text-emerald-400 text-white text-center rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2"
+                                                    >
+                                                        <i className="fab fa-github text-sm"></i> Code
+                                                    </a>
                                                 </div>
                                             </div>
-                                        </div>
-
-                                        {/* Glassmorphism Hover Overlay for Actions */}
-                                        <div className="absolute inset-0 bg-[#07070a]/80 backdrop-blur-sm opacity-0 group-hover/card:opacity-100 flex items-center justify-center gap-4 transition-opacity duration-300 z-20">
-                                            <a href="#" className="w-12 h-12 rounded-full bg-emerald-500 flex items-center justify-center text-black hover:bg-emerald-400 hover:scale-110 transition-all shadow-accent group/btn">
-                                                <i className="fas fa-external-link-alt text-lg group-hover/btn:rotate-12 transition-transform"></i>
-                                            </a>
-                                            <a href="#" className="w-12 h-12 rounded-full border border-gray-500 bg-gray-900/50 flex items-center justify-center text-white hover:border-emerald-400 hover:text-emerald-400 hover:scale-110 transition-all">
-                                                <i className="fab fa-github text-xl"></i>
-                                            </a>
                                         </div>
                                     </motion.div>
                                 </div>
