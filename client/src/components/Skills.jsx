@@ -1,62 +1,201 @@
-import React from 'react';
-import { motion } from 'framer-motion';
+import React, { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 
-const Skills = ({ data: skillsData }) => {
+const Skills = () => {
+
+    const skillsData = [
+        {
+            category: "Data Science",
+            icon: "fa-chart-line",
+            items: [
+                { name: "Pandas", icon: "fa-solid fa-table", level: "90%" },
+                { name: "NumPy", icon: "fa-solid fa-calculator", level: "85%" },
+                { name: "Matplotlib", icon: "fa-solid fa-chart-column", level: "85%" },
+                { name: "Seaborn", icon: "fa-solid fa-chart-pie", level: "80%" },
+                { name: "Machine Learning", icon: "fa-solid fa-brain", level: "78%" }
+            ]
+        },
+        {
+            category: "Programming",
+            icon: "fa-code",
+            items: [
+                { name: "Java", icon: "fa-brands fa-java", level: "90%" },
+                { name: "Python", icon: "fa-brands fa-python", level: "88%" },
+                { name: "C++", icon: "fa-solid fa-code", level: "80%" },
+                { name: "JavaScript", icon: "fa-brands fa-js", level: "82%" }
+            ]
+        },
+        {
+            category: "Core CS",
+            icon: "fa-microchip",
+            items: [
+                { name: "Data Structures", icon: "fa-solid fa-diagram-project", level: "80%" },
+                { name: "Algorithms", icon: "fa-solid fa-gears", level: "78%" },
+                { name: "Operating Systems", icon: "fa-solid fa-desktop", level: "75%" },
+                { name: "DBMS", icon: "fa-solid fa-server", level: "78%" }
+            ]
+        },
+        {
+            category: "Database & Tools",
+            icon: "fa-database",
+            items: [
+                { name: "MongoDB", icon: "fa-solid fa-database", level: "85%" },
+                { name: "Git", icon: "fa-brands fa-git-alt", level: "88%" },
+                { name: "GitHub", icon: "fa-brands fa-github", level: "90%" },
+                { name: "Streamlit", icon: "fa-solid fa-chart-simple", level: "82%" }
+            ]
+        }
+    ];
+
+    const [activeTab, setActiveTab] = useState(0);
+    const groups = skillsData;
+
     return (
-        <section id="skills" className="py-24 relative z-10">
+        <section id="skills" className="py-24 bg-[#07070a]">
             <div className="max-w-7xl mx-auto px-6">
+
                 <motion.div
                     initial={{ opacity: 0, y: -20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     className="text-center mb-16"
                 >
-                    <h2 className="text-4xl font-bold text-white section-heading">
-                        My <span className="text-emerald-400">Skills</span>
+
+                    <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+                        Technical <span className="text-emerald-400">Excellence</span>
                     </h2>
-                    <p className="text-gray-400 mt-4 max-w-2xl mx-auto">
-                        Technologies and tools I work with to build intelligent solutions.
+
+                    <p className="text-gray-400 max-w-2xl mx-auto text-lg">
+                        A specialized toolkit focused on Data Science, Machine Learning, and Modern Web Architectures.
                     </p>
+
                 </motion.div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {(skillsData || []).map((skillGroup, idx) => (
-                        <motion.div
-                            key={idx}
-                            initial={{ opacity: 0, y: 30 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: idx * 0.1 }}
-                            className="glass-card p-8 group hover-border-accent bg-[#0d0d16]/80 flex flex-col items-center text-center relative overflow-hidden"
+
+                {/* Tabs */}
+
+                <div className="flex flex-wrap justify-center gap-3 mb-14 p-2 bg-[#11111a] border border-white/5 rounded-2xl max-w-3xl mx-auto">
+
+                    {groups.map((group, idx) => (
+
+                        <button
+                            key={group.category}
+                            onClick={() => setActiveTab(idx)}
+                            className={`px-6 py-3 rounded-xl font-bold text-sm transition-all duration-300 flex items-center gap-2 ${activeTab === idx
+                                ? "bg-emerald-500 text-black shadow-lg shadow-emerald-500/20"
+                                : "text-gray-400 hover:text-white hover:bg-white/5"
+                                }`}
                         >
-                            {/* Glowing BG effect behind icon */}
-                            <div className="absolute top-8 left-1/2 -translate-x-1/2 w-24 h-24 bg-emerald-500/10 rounded-full blur-xl group-hover:bg-emerald-500/20 transition-all duration-500"></div>
 
-                            {/* Icon */}
-                            <div className="w-16 h-16 rounded-2xl bg-[#1a1a24] border border-white/10 flex items-center justify-center mb-6 relative z-10 group-hover:scale-110 group-hover:border-emerald-500/40 transition-all duration-300">
-                                <i className={`fas ${skillGroup.icon} text-3xl text-gradient`}></i>
-                            </div>
+                            <i className={`fas ${group.icon}`}></i>
 
-                            <h3 className="text-xl font-bold text-white mb-6 relative z-10 w-full pb-4 border-b border-white/5">
-                                {skillGroup.category}
-                            </h3>
+                            {group.category}
 
-                            {/* Dense Skill Grid */}
-                            <div className="flex flex-wrap justify-center gap-2 relative z-10">
-                                {skillGroup.items.map(item => (
-                                    <span
-                                        key={item}
-                                        className="px-3 py-1.5 text-sm font-medium bg-[#151520] border border-gray-700/50 text-gray-300 rounded-md hover:text-emerald-400 hover:border-emerald-500/40 transition-colors cursor-default"
-                                    >
-                                        {item}
-                                    </span>
-                                ))}
-                            </div>
-                        </motion.div>
+                        </button>
+
                     ))}
+
                 </div>
+
+
+                {/* Skills Grid */}
+
+                <div className="relative min-h-[400px]">
+
+                    <AnimatePresence mode="wait">
+
+                        <motion.div
+                            key={activeTab}
+                            initial={{ opacity: 0, y: 20 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            exit={{ opacity: 0, y: -20 }}
+                            transition={{ duration: 0.3 }}
+                            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+                        >
+
+                            {groups[activeTab].items.map((skill, idx) => (
+
+                                <motion.div
+                                    key={skill.name}
+                                    initial={{ opacity: 0, scale: 0.95 }}
+                                    animate={{ opacity: 1, scale: 1 }}
+                                    transition={{ delay: idx * 0.05 }}
+                                    className="p-6 rounded-2xl bg-[#11111a] border border-white/5 hover:border-emerald-500/30 transition-all group relative overflow-hidden"
+                                >
+
+
+                                    <div className="flex items-center gap-5 mb-5">
+
+                                        <div className="w-14 h-14 rounded-xl bg-[#1a1a24] border border-white/10 flex items-center justify-center text-3xl text-emerald-400 group-hover:scale-110 transition-transform">
+
+                                            <i className={skill.icon}></i>
+
+                                        </div>
+
+
+                                        <div>
+
+                                            <h4 className="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors">
+
+                                                {skill.name}
+
+                                            </h4>
+
+                                            <span className="text-xs font-bold text-emerald-500/60 uppercase">
+
+                                                {parseInt(skill.level) > 85
+                                                    ? "Expert"
+                                                    : parseInt(skill.level) > 75
+                                                        ? "Intermediate"
+                                                        : "Proficient"}
+
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    {/* Progress bar */}
+
+                                    <div>
+
+                                        <div className="flex justify-between text-xs text-gray-400 mb-1">
+
+                                            <span>Proficiency</span>
+
+                                            <span>{skill.level}</span>
+
+                                        </div>
+
+
+                                        <div className="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+
+                                            <motion.div
+                                                initial={{ width: 0 }}
+                                                animate={{ width: skill.level }}
+                                                transition={{ duration: 1 }}
+                                                className="h-full bg-gradient-to-r from-emerald-600 to-emerald-400"
+                                            />
+
+                                        </div>
+
+                                    </div>
+
+                                </motion.div>
+
+                            ))}
+
+                        </motion.div>
+
+                    </AnimatePresence>
+
+                </div>
+
             </div>
+
         </section>
+
     );
 };
 

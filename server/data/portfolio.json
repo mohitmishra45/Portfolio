@@ -43,44 +43,45 @@
     },
     "skills": [
         {
-            "category": "Programming Languages",
-            "items": [
-                "Python",
-                "C",
-                "C++",
-                "Java",
-                "JavaScript",
-                "SQL",
-                "HTML5",
-                "CSS"
-            ],
+            "category": "Programming",
             "icon": "fa-code",
-            "color": "emerald"
+            "items": [
+                { "name": "Python", "level": "90%", "icon": "fab fa-python" },
+                { "name": "C", "level": "85%", "icon": "fa-solid fa-c" },
+                { "name": "C++", "level": "85%", "icon": "fa-solid fa-code" },
+                { "name": "Java", "level": "75%", "icon": "fab fa-java" },
+                { "name": "JavaScript", "level": "80%", "icon": "fab fa-js" },
+                { "name": "SQL", "level": "85%", "icon": "fa-solid fa-database" }
+            ]
         },
         {
-            "category": "Data Science & ML",
+            "category": "Databases",
+            "icon": "fa-server",
             "items": [
-                "Scikit-Learn",
-                "NumPy",
-                "Pandas",
-                "Exploratory Data Analysis (EDA)",
-                "Generative AI",
-                "Machine Learning"
-            ],
-            "icon": "fa-brain",
-            "color": "purple"
+                { "name": "SQL", "level": "85%", "icon": "fa-solid fa-database" },
+                { "name": "Oracle", "level": "70%", "icon": "fa-solid fa-cloud" }
+            ]
         },
         {
-            "category": "Frameworks & Libraries",
-            "items": [
-                "React.js",
-                "Node.js",
-                "Flask",
-                "Tkinter",
-                "Streamlit"
-            ],
+            "category": "Frameworks",
             "icon": "fa-layer-group",
-            "color": "pink"
+            "items": [
+                { "name": "React.js", "level": "80%", "icon": "fab fa-react" },
+                { "name": "Node.js", "level": "75%", "icon": "fab fa-node-js" },
+                { "name": "Flask", "level": "70%", "icon": "fa-solid fa-leaf" },
+                { "name": "Streamlit", "level": "85%", "icon": "fa-solid fa-chart-line" }
+            ]
+        },
+        {
+            "category": "Libraries",
+            "icon": "fa-book",
+            "items": [
+                { "name": "NumPy", "level": "85%", "icon": "fa-solid fa-calculator" },
+                { "name": "Pandas", "level": "90%", "icon": "fa-solid fa-table" },
+                { "name": "Scikit-Learn", "level": "85%", "icon": "fa-solid fa-robot" },
+                { "name": "Tkinter", "level": "70%", "icon": "fa-solid fa-window-maximize" },
+                { "name": "Matplotlib", "level": "80%", "icon": "fa-solid fa-chart-pie" }
+            ]
         }
     ],
     "experience": [
